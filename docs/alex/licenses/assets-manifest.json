@@ -288,6 +288,46 @@
    "bytes": 0,
    "licence": "",
    "status": "placeholder"
+  },
+  {
+   "key": "music:after-class.mp3",
+   "path": "assets/audio/music/after-class.mp3",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "sfx:blocked.mp3",
+   "path": "assets/audio/sfx/blocked.mp3",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "sfx:paper.mp3",
+   "path": "assets/audio/sfx/paper.mp3",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "sfx:received.mp3",
+   "path": "assets/audio/sfx/received.mp3",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "sfx:ring.mp3",
+   "path": "assets/audio/sfx/ring.mp3",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
   }
  ]
 }
