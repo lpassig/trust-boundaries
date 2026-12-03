@@ -1,0 +1,245 @@
+{
+ "game": "trust-boundaries-alex",
+ "assets": [
+  {
+   "key": "img:alex",
+   "path": "assets/img/alex.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:alex-assignment",
+   "path": "assets/img/alex-assignment.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:alex-workbook",
+   "path": "assets/img/alex-workbook.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:card",
+   "path": "assets/img/card.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:dad",
+   "path": "assets/img/dad.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:decor/bank",
+   "path": "assets/img/decor/bank.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:decor/bedroom",
+   "path": "assets/img/decor/bedroom.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:decor/kitchen",
+   "path": "assets/img/decor/kitchen.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:decor/landing",
+   "path": "assets/img/decor/landing.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:decor/laptop",
+   "path": "assets/img/decor/laptop.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:decor/living",
+   "path": "assets/img/decor/living.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:decor/miaRoom",
+   "path": "assets/img/decor/miaRoom.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:decor/outside",
+   "path": "assets/img/decor/outside.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:decor/phone",
+   "path": "assets/img/decor/phone.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:decor/school",
+   "path": "assets/img/decor/school.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:decor/title",
+   "path": "assets/img/decor/title.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:grandparents",
+   "path": "assets/img/grandparents.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:jo",
+   "path": "assets/img/jo.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:landline",
+   "path": "assets/img/landline.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:laptop",
+   "path": "assets/img/laptop.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:managed-phone",
+   "path": "assets/img/managed-phone.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:map",
+   "path": "assets/img/map.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:mia",
+   "path": "assets/img/mia.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:music",
+   "path": "assets/img/music.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:parent",
+   "path": "assets/img/parent.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:pause",
+   "path": "assets/img/pause.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:phone",
+   "path": "assets/img/phone.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:teacher",
+   "path": "assets/img/teacher.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:tom",
+   "path": "assets/img/tom.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:workbook",
+   "path": "assets/img/workbook.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  }
+ ]
+}

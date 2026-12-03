@@ -1,0 +1,22 @@
+{
+  "name": "Trust Boundaries · Alex’s story",
+  "short_name": "Trust Boundaries",
+  "description": "Follow Alex from Tom’s dare to a finished railway report.",
+  "start_url": "/trust-boundaries/alex/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#181728",
+  "theme_color": "#181728",
+  "icons": [
+    {
+      "src": "/trust-boundaries/alex/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/trust-boundaries/alex/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
