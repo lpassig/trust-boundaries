@@ -18,8 +18,56 @@
    "status": "placeholder"
   },
   {
+   "key": "img:alex-assignment-hidden-phone",
+   "path": "assets/img/alex-assignment-hidden-phone.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:alex-assignment-school-phone",
+   "path": "assets/img/alex-assignment-school-phone.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:alex-hidden-phone",
+   "path": "assets/img/alex-hidden-phone.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:alex-school-phone",
+   "path": "assets/img/alex-school-phone.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
    "key": "img:alex-workbook",
    "path": "assets/img/alex-workbook.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:alex-workbook-hidden-phone",
+   "path": "assets/img/alex-workbook-hidden-phone.webp",
+   "sha256": "",
+   "bytes": 0,
+   "licence": "",
+   "status": "placeholder"
+  },
+  {
+   "key": "img:alex-workbook-school-phone",
+   "path": "assets/img/alex-workbook-school-phone.webp",
    "sha256": "",
    "bytes": 0,
    "licence": "",
