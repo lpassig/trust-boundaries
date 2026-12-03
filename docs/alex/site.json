@@ -1,10 +1,11 @@
 {
   "lang": "en",
-  "title": "Trust Boundaries · Alex’s story",
-  "shortName": "Trust Boundaries",
-  "description": "Follow Alex from Tom’s dare to a finished railway report.",
+  "title": "grand theft access · A Trust Boundaries Story",
+  "shortName": "grand theft access",
+  "description": "Every privilege has a price. Follow Alex from Tom’s dare to a finished railway report.",
+  "url": "https://lpassig.github.io/trust-boundaries/alex/",
   "themeColor": "#181728",
   "artStyle": "cel",
-  "trustedExtensions": "427a1efc7f93983b27314c029b156f869522dab0825ba8a286437d43b1eff0e1",
+  "trustedExtensions": "0fb15ba9af82576632a6b465157d4cd246baeca3a30d5e9f651e8bc5cc41b012",
   "engine": "4.7.4"
 }

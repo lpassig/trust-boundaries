@@ -1,7 +1,7 @@
 {
-  "name": "Trust Boundaries · Alex’s story",
-  "short_name": "Trust Boundaries",
-  "description": "Follow Alex from Tom’s dare to a finished railway report.",
+  "name": "grand theft access · A Trust Boundaries Story",
+  "short_name": "grand theft access",
+  "description": "Every privilege has a price. Follow Alex from Tom’s dare to a finished railway report.",
   "start_url": "/trust-boundaries/alex/",
   "display": "standalone",
   "orientation": "landscape",

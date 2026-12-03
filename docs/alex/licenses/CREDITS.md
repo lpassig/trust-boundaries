@@ -1,4 +1,4 @@
-# Credits: Trust Boundaries · Alex’s story
+# Credits: grand theft access · A Trust Boundaries Story
 
 Built with quest'n'click (MIT, see LICENSE). Assets of this game, by entry of its provenance (assets-manifest.json lists every file):
 
