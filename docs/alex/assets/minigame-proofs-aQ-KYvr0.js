@@ -1,0 +1,1 @@
+import{N as e}from"./index-7RlEK4b6.js";var t=`minigame transcript refused:`,n={"code-wheel":(t,n)=>e(t,n)};function r(e,t,r){let i=Object.hasOwn(n,e)?n[e]:void 0;return i?i(t,r):{error:`the minigame ${e} records no transcript`}}export{t as TRANSCRIPT_REFUSED,r as proveMinigame};
