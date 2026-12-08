@@ -1,6 +1,6 @@
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
-const R=require('../v2/rules.js'),I=require('../v2/interactions.js');
+const R=require('../classic/rules.js'),I=require('../classic/interactions.js');
 function run(s,action,payload={}){
  const result=R.act(s,s.journey||'teen',action,payload);
  assert(!['blocked','refused'].includes(result.event.kind),result.event.text);

@@ -1,1 +1,0 @@
-var e=e=>`web-scumm.studio-demo.${e}`;function t(t,n){try{let r=t?.getItem(e(n)),i=r?JSON.parse(r):[];return Array.isArray(i)?i.filter(e=>e&&typeof e.kind==`string`):[]}catch{return[]}}function n(t,n,r){try{r.length?t?.setItem(e(n),JSON.stringify(r)):t?.removeItem(e(n))}catch{}}export{t as readPatches,n as writePatches};

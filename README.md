@@ -6,14 +6,14 @@ Play as Alex, a gifted teenager deciding what to do with the access he’s given
 
 **[Play in English](https://lpassig.github.io/trust-boundaries/?lang=en) · [Auf Deutsch spielen](https://lpassig.github.io/trust-boundaries/?lang=de)**
 
-## Earlier editions
+## Game links
 
-- [Alex V2 artwork edition](https://lpassig.github.io/trust-boundaries/alex-v2/)
-- [Original standalone Alex](https://lpassig.github.io/trust-boundaries/alex/)
-- [Classic Alex and Nova](https://lpassig.github.io/trust-boundaries/v2/) and its [architecture guide](https://lpassig.github.io/trust-boundaries/v2/#architecture)
+- [Alex V3](https://lpassig.github.io/trust-boundaries/alex-v3/) is the main game.
+- Older [Alex](https://lpassig.github.io/trust-boundaries/alex/) and [Alex V2](https://lpassig.github.io/trust-boundaries/alex-v2/) links open V3 with their original language and chapter parameters. V3 uses its own browser saves.
+- [Classic Alex and Nova](https://lpassig.github.io/trust-boundaries/v2/) and the [architecture guide](https://lpassig.github.io/trust-boundaries/v2/#architecture) are separate. Classic bookmarks such as `/#nova` and `/#architecture` still work.
 
-Classic bookmarks such as `/#nova` and `/#architecture` continue to open the corresponding pages.
+## Repository layout
 
-## Repository
-
-GitHub Pages serves `docs/`. The homepage opens the Alex V3 release in `docs/alex-v3/`. The classic game and offline builds use the `v2/` source. See the [classic edition README](v2/README.md) for its build and verification commands.
+- `docs/alex-v3/` contains the published game.
+- `pages/legacy-alex/` contains the older-link redirect and offline update files. Run `python3 build-alex-redirects.py` to regenerate the two aliases under `docs/`.
+- `classic/` contains the classic game source. See the [classic edition README](classic/README.md) for its build and verification commands.

@@ -1,5 +1,5 @@
 const test=require('node:test'),assert=require('node:assert/strict');
-const R=require('../v2/rules.js'),T=require('../v2/trace.js');
+const R=require('../classic/rules.js'),T=require('../classic/trace.js');
 const act=(s,a,p={})=>R.act(s,s.journey||'agent',a,p);
 const run=(s,a,p={})=>{const r=act(s,a,p);assert(!['blocked','refused'].includes(r.event.kind),`${a}: ${r.event.text}`);return r.state;};
 function start(mode='agent'){let s=R.act(R.fresh(),mode,'begin').state;for(const a of ['read-brief','ask-pass','open','prepare'])s=run(s,a,a==='ask-pass'?{scope:'task'}:{});return s;}

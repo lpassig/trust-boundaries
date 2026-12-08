@@ -4,7 +4,7 @@ from json import dumps
 from pathlib import Path
 
 root = Path(__file__).resolve().parent
-src = root / 'v2'
+src = root / 'classic'
 parser = ArgumentParser(description=__doc__)
 parser.add_argument('--check', action='store_true', help='Report missing or stale files without writing them.')
 args = parser.parse_args()

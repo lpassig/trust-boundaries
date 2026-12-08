@@ -4,7 +4,7 @@ const {readFileSync}=require('node:fs');
 const {join}=require('node:path');
 const {createContext,runInContext}=require('node:vm');
 
-const root=join(__dirname,'..','v2');
+const root=join(__dirname,'..','classic');
 const context=createContext({});
 for(const name of ['shadow','trust-checks','nova','language','de']){
  runInContext(readFileSync(join(root,name+'.js'),'utf8'),context);

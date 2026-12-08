@@ -1,7 +1,7 @@
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
-const Lab=require('../v2/trust-checks.js');
-const Story=require('../v2/shadow.js');
+const Lab=require('../classic/trust-checks.js');
+const Story=require('../classic/shadow.js');
 const run=(id,...actions)=>Lab.replay(id,actions);
 
 test('every scenario branch resolves within an existing room and can reach a result',()=>{

@@ -1,6 +1,6 @@
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
-const Shadow=require('../v2/shadow.js');
+const Shadow=require('../classic/shadow.js');
 
 function reach(stage,until){
  let state=Shadow.fresh(stage);

@@ -1,6 +1,6 @@
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
-const Nova=require('../v2/nova.js');
+const Nova=require('../classic/nova.js');
 
 const apply=(state,id,room)=>Nova.act(Nova.visit(state,room),id);
 function walk(stage,to){

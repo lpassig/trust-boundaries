@@ -1,8 +1,8 @@
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
-const FieldGuide=require('../v2/field-guide.js');
-const Alex=require('../v2/shadow.js');
-const Nova=require('../v2/nova.js');
+const FieldGuide=require('../classic/field-guide.js');
+const Alex=require('../classic/shadow.js');
+const Nova=require('../classic/nova.js');
 
 for(const [journey,model] of Object.entries({alex:Alex,nova:Nova})){
  for(const stage of Object.keys(model.stages)){

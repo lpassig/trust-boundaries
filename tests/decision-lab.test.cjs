@@ -1,6 +1,6 @@
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
-const Lab=require('../v2/decision-lab.js');
+const Lab=require('../classic/decision-lab.js');
 
 test('CRM rejects an earlier Permit after the mission is withdrawn and returns no data',()=>{
  const permitted=Lab.begin();

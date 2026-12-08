@@ -1,7 +1,7 @@
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs'),vm=require('node:vm');
-const R=require('../v2/rules.js'),I=require('../v2/interactions.js'),T=require('../v2/trace.js');
+const R=require('../classic/rules.js'),I=require('../classic/interactions.js'),T=require('../classic/trace.js');
 const act=(s,a,p={})=>R.act(s,s.journey,a,p);
 function run(s,a,p={}){const r=act(s,a,p);assert(!['blocked','refused'].includes(r.event.kind),a+': '+r.event.text);return r.state;}
 function sourced(mode){let s=R.act(R.fresh(),mode,'begin').state;for(const a of ['read-brief','ask-pass','open','prepare','collect-source','attach-source'])s=run(s,a,a==='ask-pass'?{scope:'task'}:{});return s;}
@@ -98,7 +98,7 @@ test('scene summaries never claim final delivery or outstanding closure prematur
  }
 });
 test('Sam’s mobile marker is offset far enough to leave his face visible',()=>{
- const context=vm.createContext({});vm.runInContext(fs.readFileSync(require.resolve('../v2/story.js'),'utf8'),context);
+ const context=vm.createContext({});vm.runInContext(fs.readFileSync(require.resolve('../classic/story.js'),'utf8'),context);
  const [x,y]=vm.runInContext('STORY_PINS.teen[5]',context),scale=358/1000;
  // Sam's head is at roughly (747,329); a fixed 44px touch circle needs a 22px radius plus space.
  assert(Math.hypot(x-747,y-329)*scale>28);
@@ -153,7 +153,7 @@ test('the school app displays sign-in only after the old route is checked',()=>{
 });
 
 test('both journeys map their changing story state to the same sequence guide',()=>{
- const phases=vm.runInNewContext(fs.readFileSync(require.resolve('../v2/story.js'),'utf8')+'\nJOURNEY_SEQUENCE');
+ const phases=vm.runInNewContext(fs.readFileSync(require.resolve('../classic/story.js'),'utf8')+'\nJOURNEY_SEQUENCE');
  for(const mode of ['teen','agent']){
   let s=R.fresh();
   const stages=new Set();

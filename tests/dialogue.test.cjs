@@ -1,10 +1,10 @@
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs'),vm=require('node:vm');
-const R=require('../v2/rules.js'),I=require('../v2/interactions.js');
+const R=require('../classic/rules.js'),I=require('../classic/interactions.js');
 const context=vm.createContext({});
 vm.runInContext(fs.readFileSync(require.resolve('../assets/people.js'),'utf8')+'\n'+fs.readFileSync(require.resolve('../assets/art.js'),'utf8'),context);
-vm.runInContext(fs.readFileSync(require.resolve('../v2/story.js'),'utf8'),context);
+vm.runInContext(fs.readFileSync(require.resolve('../classic/story.js'),'utf8'),context);
 function helperReview(mode){
  let s=R.act(R.fresh(),mode,'begin').state;
  for(const a of ['read-brief','ask-pass','open','prepare','collect-source','attach-source','proof-helper']){

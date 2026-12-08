@@ -2,10 +2,10 @@ const test=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const vm=require('node:vm');
-const architecture=require('../v2/architecture.js');
+const architecture=require('../classic/architecture.js');
 
 test('architecture steps resolve to a component and threat links resolve to a request',()=>{
- const products=vm.runInNewContext(fs.readFileSync(require.resolve('../v2/products.js'),'utf8')+'\nNOVA_PRODUCTS');
+ const products=vm.runInNewContext(fs.readFileSync(require.resolve('../classic/products.js'),'utf8')+'\nNOVA_PRODUCTS');
  const sources=vm.runInNewContext(fs.readFileSync(require.resolve('../assets/protocols.js'),'utf8')+'\nPROTOCOL_SOURCES');
  const mapIds=architecture.groups.flatMap(([,ids])=>ids);
  assert.deepEqual(new Set(mapIds),new Set(Object.keys(architecture.components)));
@@ -60,7 +60,7 @@ test('deployment options refer to published protocol sources',()=>{
 });
 
 test('all three BAR stages have a deployment, a pilot and resolvable technical references',()=>{
- const stages=vm.runInNewContext(fs.readFileSync(require.resolve('../v2/story.js'),'utf8')+'\nBAR_STAGES');
+ const stages=vm.runInNewContext(fs.readFileSync(require.resolve('../classic/story.js'),'utf8')+'\nBAR_STAGES');
  const sources=vm.runInNewContext(fs.readFileSync(require.resolve('../assets/protocols.js'),'utf8')+'\nPROTOCOL_SOURCES');
  assert.deepEqual(Array.from(stages,stage=>stage.name),['Build','Authorize','Resist']);
  for(const {deployment,evidence,value} of stages){
@@ -71,7 +71,7 @@ test('all three BAR stages have a deployment, a pilot and resolvable technical r
 });
 
 test('the buyer guide lists the main and secondary product pilots with complete setup checklists',()=>{
- const needs=vm.runInNewContext(fs.readFileSync(require.resolve('../v2/products.js'),'utf8')+'\nNOVA_BUYER_NEEDS');
+ const needs=vm.runInNewContext(fs.readFileSync(require.resolve('../classic/products.js'),'utf8')+'\nNOVA_BUYER_NEEDS');
  const pilots=Array.from(needs,need=>need.pilot).filter(Boolean);
  assert.deepEqual(pilots.filter(pilot=>!pilot.secondary).map(pilot=>pilot.evidence),['iai','verify','vault','openshell']);
  assert.deepEqual(pilots.filter(pilot=>pilot.secondary).map(pilot=>pilot.evidence),['orchestrate','risk','antenna']);
