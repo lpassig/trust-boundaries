@@ -1,4 +1,4 @@
-"""Build or check the story game, its offline copies, and the previous URL redirect."""
+"""Build or check the classic Alex and Nova game and its offline copies."""
 from argparse import ArgumentParser
 from json import dumps
 from pathlib import Path
@@ -24,18 +24,10 @@ for name, path in [
     code = path.read_text(encoding='utf-8').replace('</script', '<\\/script')
     html = html.replace(f'<script src="{name}"></script>', '<script>\n' + code + '\n</script>')
 
-redirect = '''<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Trust Boundaries</title><link rel="canonical" href="https://lpassig.github.io/trust-boundaries/">
-<script>location.replace('../'+location.search+location.hash);</script>
-<noscript><meta http-equiv="refresh" content="0;url=../"></noscript></head>
-<body><p><a href="../">Play Trust Boundaries</a></p></body></html>
-'''
 outputs = {
     'play.html': html,
     'play-v2.html': html,
-    'docs/index.html': html,
-    'docs/v2/index.html': redirect,
+    'docs/v2/index.html': html,
 }
 
 if args.check:
@@ -52,4 +44,4 @@ else:
         path = root / name
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(content.encode('utf-8'))
-    print('Built the main game, offline copies, and previous-URL redirect.')
+    print('Built the classic game and its offline copies.')

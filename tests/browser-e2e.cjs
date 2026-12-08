@@ -7,7 +7,7 @@ const {pathToFileURL} = require('node:url');
 
 // Run with local Chromium or Google Chrome. No game credentials or real browser profile are used.
 const profile = mkdtempSync(path.join(tmpdir(),'trust-scene-qa-'));
-const game = path.resolve(process.argv[2] || 'docs/index.html');
+const game = path.resolve(process.argv[2] || 'docs/v2/index.html');
 const executable = process.env.CHROME || (process.platform==='darwin'
   ? '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' : 'chromium');
 const chrome = spawn(executable, [
